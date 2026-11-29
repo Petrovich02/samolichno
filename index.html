@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="САМОЛИЧНО — мелодичный рэп, трэп и поп. Авторские треки и тексты песен.">
+  <meta name="theme-color" content="#111410">
+  <title>САМОЛИЧНО — музыка</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="tracks.js"></script>
+  <script defer src="player.js"></script>
+</head>
+<body>
+  <a class="skip" href="#music">К трекам</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>САМОЛИЧНО</a>
+      <nav aria-label="Разделы сайта">
+        <a href="#music">Музыка</a>
+        <a href="#about">Об артисте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="artist-name">
+      <img class="hero-image" src="assets/tape-reel.webp" alt="" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <h1 id="artist-name">САМОЛИЧНО</h1>
+        <p>Мелодичный рэп, трэп и поп</p>
+        <a class="listen" href="#music"><span class="triangle" aria-hidden="true"></span>Слушать треки</a>
+      </div>
+    </section>
+
+    <section class="wrap music" id="music" aria-labelledby="music-title">
+      <div class="section-heading">
+        <h2 id="music-title">Музыка</h2>
+        <span class="track-count" id="track-count"></span>
+      </div>
+      <div class="music-grid" id="music-grid" hidden>
+        <ol id="track-list" class="track-list" aria-label="Треки"></ol>
+
+        <div class="player-column">
+          <section class="player" aria-label="Аудиоплеер">
+            <div class="player-label"><span aria-hidden="true"></span><p id="playback-status" aria-live="polite">Выбранный трек</p></div>
+            <h3 id="selected-track"></h3>
+            <div class="waveform">
+              <div id="wave-bars" class="wave-bars" aria-hidden="true"></div>
+              <input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Позиция воспроизведения" disabled>
+            </div>
+            <div class="time" aria-hidden="true"><span id="elapsed">0:00</span><span id="duration"></span></div>
+            <div class="transport">
+              <button id="previous" class="step-button" type="button" aria-label="Предыдущий трек"><span class="step previous" aria-hidden="true"></span></button>
+              <button id="toggle" class="player-toggle" type="button" aria-label="Воспроизвести"><span class="play-icon" aria-hidden="true"></span></button>
+              <button id="next" class="step-button" type="button" aria-label="Следующий трек"><span class="step" aria-hidden="true"></span></button>
+            </div>
+            <audio id="audio" preload="metadata"></audio>
+          </section>
+          <details class="lyrics">
+            <summary>Текст песни</summary>
+            <p id="lyrics-note" class="lyrics-note" hidden>Расшифровка с записи</p>
+            <div id="lyrics-text" class="lyrics-text"></div>
+          </details>
+        </div>
+      </div>
+      <noscript>
+        <ul class="audio-links">
+          <li><a href="assets/audio/Мне мало.mp3">Мне мало</a></li>
+          <li><a href="assets/audio/Я оставляю свет.mp3">Я оставляю свет</a></li>
+          <li><a href="assets/audio/Не молчи.mp3">Не молчи</a></li>
+          <li><a href="assets/audio/Если суждено.mp3">Если суждено</a></li>
+          <li><a href="assets/audio/Я с тобой живой.mp3">Я с тобой живой</a></li>
+        </ul>
+      </noscript>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <h2 id="about-title">Об артисте</h2>
+        <p>САМОЛИЧНО — мой музыкальный проект. Я делаю треки на стыке мелодичного рэпа, трэпа и попа. Собираю аранжировки вокруг голоса и мелодии. В них часто звучат пиано, гитара и плотный бас.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer"><a href="#top">САМОЛИЧНО</a></footer>
+</body>
+</html>
