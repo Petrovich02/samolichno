@@ -289,11 +289,19 @@ h2 {
 .about { background: #dfe4d7; }
 .about-inner {
   display: grid;
-  grid-template-columns: minmax(0, .95fr) minmax(0, 1.25fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
+  align-items: center;
   gap: 1.6rem 3.5rem;
   padding-block: clamp(2.7rem, 6vw, 5rem);
 }
-.about-inner p { max-width: 36rem; font-size: clamp(1rem, 2.1vw, 1.3rem); line-height: 1.63; }
+.about-copy p { max-width: 36rem; margin-top: 1.25rem; font-size: clamp(1rem, 2.1vw, 1.3rem); line-height: 1.63; }
+.artist-portrait {
+  display: block;
+  width: min(100%, 22rem);
+  height: auto;
+  justify-self: end;
+  border-radius: .6rem;
+}
 .site-footer { display: flex; align-items: center; min-height: 4.5rem; }
 .site-footer a { font-size: .8rem; color: var(--muted); }
 
@@ -303,6 +311,7 @@ h2 {
   .hero-image { object-position: 61% center; }
   .hero::after { background: linear-gradient(90deg, #0c100ad6, #0c100a5f); }
   .music-grid, .about-inner { grid-template-columns: minmax(0, 1fr); }
+  .artist-portrait { justify-self: start; }
   .music-grid { gap: 1.35rem; }
   .player-column { width: 100%; }
 }
